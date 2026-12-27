@@ -18,7 +18,7 @@ Then I saw an interesting implementation of "programming by rewriting"
 I want to implement it, because it can be used to implement
 nanopass compiler framework and computer algebra system.
 
-Meaning while I have already planned to add data constructor to `xieyuheng/whereabouts`,
+Meanwhile I have already planned to add data constructor to `xieyuheng/whereabouts`,
 a language of "programming by rewriting" can reuse the expressions of `xieyuheng/whereabouts`.
 
 Thus I decided to add "programming by rewriting" to `xieyuheng/whereabouts`.
